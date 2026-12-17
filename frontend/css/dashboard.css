@@ -1,0 +1,684 @@
+
+/* ==============================
+   Dashboard Container
+============================== */
+
+.dashboard-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 35px 40px;
+}
+
+
+/* ==============================
+   Page Heading
+============================== */
+
+/* Original Page Heading (kept as comment):
+.page-heading {
+    margin-bottom: 28px;
+}
+*/
+
+.page-heading {
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.dashboard-status {
+    font-size: 12px;
+    font-weight: 600;
+    color: #153e68;
+    background: #edf3f9;
+    border: 1px solid #d5e2f0;
+    padding: 8px 14px;
+    border-radius: 999px;
+}
+
+.dashboard-status.is-error {
+    color: #991b1b;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.page-heading h1 {
+    color: #153e68;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #7b8796;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   Welcome Card
+============================== */
+
+.welcome-card {
+    background: linear-gradient(120deg, #153e68, #285985);
+    border-radius: 13px;
+    padding: 35px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 30px;
+    color: white;
+    box-shadow: 0 4px 18px rgba(20, 45, 75, 0.12);
+}
+
+.welcome-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #d3e2f1;
+    margin-bottom: 12px;
+}
+
+.welcome-text h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.welcome-text p {
+    font-size: 14px;
+    color: #e0eaf4;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.welcome-button {
+    display: inline-block;
+    padding: 11px 20px;
+    background: white;
+    color: #153e68;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.welcome-button:hover {
+    background: #edf3f9;
+    transform: translateY(-2px);
+}
+
+.welcome-button-outline {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.welcome-button-outline:hover {
+    background: rgba(255, 255, 255, 0.24);
+    color: #ffffff;
+}
+
+
+/* ==============================
+   Welcome Avatar
+============================== */
+
+.welcome-avatar {
+    width: 115px;
+    height: 115px;
+    min-width: 115px;
+    border-radius: 50%;
+    background: #e7eef6;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #153e68;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.welcome-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ==============================
+   Dashboard Sections
+============================== */
+
+.dashboard-section {
+    background: #ffffff;
+    border-radius: 13px;
+    padding: 28px 30px;
+    margin-bottom: 25px;
+    border: 1px solid #edf0f5;
+    box-shadow: 0 3px 15px rgba(20, 45, 75, 0.05);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    color: #153e68;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: #8995a5;
+    font-size: 13px;
+}
+
+.section-icon {
+    width: 42px;
+    height: 42px;
+    background: #edf3f9;
+    color: #153e68;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+
+/* ==============================
+   Student Information
+============================== */
+
+.student-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.student-info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.info-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3f9;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.student-info-card label {
+    display: block;
+    font-size: 12px;
+    color: #8290a2;
+    margin-bottom: 8px;
+}
+
+.student-info-card p {
+    color: #293b50;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==============================
+   Quick Access
+============================== */
+
+.quick-access-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.quick-access-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.2s ease;
+    min-width: 0;
+}
+
+.quick-access-card:hover {
+    border-color: #b8cce0;
+    background: #f8fafc;
+    transform: translateY(-2px);
+}
+
+.quick-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3f9;
+    color: #153e68;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.quick-access-card h3 {
+    color: #153e68;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.quick-access-card p {
+    color: #8995a5;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.card-arrow {
+    margin-left: auto;
+    color: #153e68;
+    font-size: 20px;
+}
+
+
+/* ==============================
+   Social Links
+============================== */
+
+.social-links-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.social-link {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.social-link:hover {
+    background-color: #f0f5ff;
+    border-color: #2563eb;
+}
+
+
+/* ==============================
+   KPI Summary Cards
+============================== */
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #edf0f5;
+    border-radius: 13px;
+    padding: 20px 22px;
+    box-shadow: 0 3px 15px rgba(20, 45, 75, 0.05);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    border-color: #c9d9ea;
+}
+
+.kpi-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.kpi-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6c7a8c;
+}
+
+.kpi-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: #edf3f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #153e68;
+    margin-bottom: 6px;
+    line-height: 1.2;
+}
+
+.kpi-sub {
+    font-size: 12px;
+    color: #8290a2;
+}
+
+
+/* ==============================
+   Progress Tracking Bars
+============================== */
+
+.overall-score-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #edf3f9;
+    border: 1px solid #d5e2f0;
+    border-radius: 10px;
+    padding: 9px 14px;
+}
+
+.overall-score-badge span {
+    font-size: 12px;
+    color: #55667a;
+    font-weight: 600;
+}
+
+.overall-score-badge strong {
+    font-size: 18px;
+    color: #153e68;
+}
+
+.progress-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 26px;
+}
+
+.progress-item {
+    background: #f8fafc;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    padding: 16px 18px;
+}
+
+.progress-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.progress-header h3 {
+    font-size: 14px;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.progress-detail {
+    display: block;
+    font-size: 12px;
+    color: #7b8796;
+}
+
+.progress-percent {
+    font-size: 14px;
+    font-weight: 700;
+    color: #153e68;
+    white-space: nowrap;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+}
+
+.progress-navy {
+    background: linear-gradient(90deg, #153e68, #285985);
+}
+
+.progress-blue {
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+}
+
+.progress-teal {
+    background: linear-gradient(90deg, #0d9488, #2dd4bf);
+}
+
+.progress-amber {
+    background: linear-gradient(90deg, #d97706, #fbbf24);
+}
+
+
+/* ==============================
+   Analytics Charts Grid
+============================== */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.chart-card {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card .section-heading {
+    margin-bottom: 18px;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 260px;
+    width: 100%;
+}
+
+.chart-wrapper canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.chart-empty {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #8290a2;
+    text-align: center;
+}
+
+
+/* ==============================
+   Recent Progress Milestones
+============================== */
+
+.milestones-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.milestone-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+}
+
+.milestone-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.milestone-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #edf3f9;
+    color: #153e68;
+    white-space: nowrap;
+}
+
+.milestone-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+.milestone-meta {
+    font-size: 12px;
+    color: #7b8796;
+    margin-top: 2px;
+}
+
+.milestone-date {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.milestone-empty {
+    font-size: 13px;
+    color: #8290a2;
+    padding: 12px 4px;
+}
+
+
+/* ==============================
+   Footer
+============================== */
+
+.dashboard-footer {
+    text-align: center;
+    color: #9aa5b3;
+    font-size: 12px;
+    padding: 15px 0;
+}
+
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 960px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .charts-grid,
+    .progress-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        padding: 25px 20px;
+    }
+
+    .welcome-card {
+        padding: 28px 25px;
+    }
+
+    .welcome-text h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .dashboard-container {
+        padding: 22px 15px;
+    }
+
+    .welcome-card {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding: 25px 20px;
+    }
+
+    .welcome-avatar {
+        width: 90px;
+        height: 90px;
+        min-width: 90px;
+    }
+
+    .welcome-text h1 {
+        font-size: 21px;
+    }
+
+    .student-info-grid,
+    .quick-access-grid,
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .milestone-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-section {
+        padding: 22px 18px;
+    }
+}

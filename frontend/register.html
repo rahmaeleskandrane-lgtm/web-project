@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PSU Student Skill Record - Register</title>
+
+  
+    <link rel="stylesheet" href="css/register.css">
+    
+    
+</head>
+
+<body>
+    <main class="register-page">
+        <!-- Left Side: University Image -->
+        <section class="image-side">
+            <div class="image-overlay">
+                <h1>Port Said University</h1>
+                <p> Build your skills. Record your achievements.
+                    Shape your future.</p>
+            </div>
+        </section>
+        <!-- Right Side: Registration Form -->
+        <section class="form-side">
+            <div class="register-card">
+                <h2>Create Your Account</h2>
+                <p class="subtitle">
+                    Join the PSU Student Skill Record
+                </p>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="full_name">Full Name *</label>
+                        <input
+                            type="text"
+                            id="full_name"
+                            required
+                            maxlength="150"
+                        >
+
+                    </div>
+                    <div class="form-group">
+                        <label for="email">University Email *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            required
+                            maxlength="150"
+                        >
+
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input
+                            type="password"
+                            id="password"
+                            required
+                            minlength="8"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="student_id">Student ID *</label>
+                        <input type="text" id="student_id" required maxlength="30" >
+                    </div>
+                    <div class="form-group">
+                        <label for="faculty">Faculty *</label>
+                        <select id="faculty" required>
+                            <option value="">Select Faculty</option>
+                            <option value="Engineering">Faculty of Engineering</option>
+                            <option value="Science">Faculty of Science</option>
+                            <option value="Management Technology and Information Systems">
+                                 Faculty of Management Technology and Information Systems
+                            </option>
+                            <option value="Medicine">Faculty of Medicine</option>
+                            <option value="Pharmacy">Faculty of Pharmacy</option>
+                            <option value="Nursing">Faculty of Nursing</option>
+                            <option value="Physical Therapy">Faculty of Physical Therapy</option>
+                            <option value="Commerce">Faculty of Commerce</option>
+                            <option value="Education">Faculty of Education</option>
+                            <option value="Specific Education">Faculty of Specific Education</option>
+                            <option value="Physical Education">Faculty of Physical Education</option>
+                            <option value="Early Childhood Education">
+                                Faculty of Early Childhood Education
+                            </option>
+                            <option value="Arts">Faculty of Arts</option>
+                            <option value="Law">Faculty of Law</option>
+
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <input
+                            type="text"
+                            id="department"
+                            maxlength="100"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="academic_year">Academic Year</label>
+                        <select id="academic_year">
+                            <option value="">Select Year</option>
+                            <option value="First Year">First Year</option>
+                            <option value="Second Year">Second Year</option>
+                            <option value="Third Year">Third Year</option>
+                            <option value="Fourth Year">Fourth Year</option>
+                            <option value="Fifth Year">Fifth Year</option>
+                            <option value="Graduated">Graduated</option>
+                        </select>
+                    </div>
+                    <button type="submit" id="registerBtn">
+                        Create Account
+                    </button>
+                    <p id="message"></p>
+                    <p class="login-link">Already have an account? <a href="login.html">Log in</a></p>
+                </form>
+            </div>
+        </section>
+        
+    
+    </main>
+    
+
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>

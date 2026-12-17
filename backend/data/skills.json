@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1797014477018",
+    "name": "python",
+    "type": "Technical",
+    "level": "Advanced"
+  },
+  {
+    "id": "1797016282274",
+    "name": "java",
+    "type": "Technical",
+    "level": "Intermediate"
+  },
+  {
+    "id": "1797098106548",
+    "name": "javascript",
+    "type": "Technical",
+    "level": "Intermediate"
+  },
+  {
+    "id": "1797442868749",
+    "userId": 5,
+    "name": "manage time",
+    "type": "Soft",
+    "level": "Advanced"
+  },
+  {
+    "id": "1797505167600",
+    "userId": 10,
+    "name": "python",
+    "type": "Technical",
+    "level": "Beginner"
+  },
+  {
+    "id": "1797516587471",
+    "userId": 9,
+    "name": "yyyuuuu",
+    "type": "Soft",
+    "level": "Advanced"
+  },
+  {
+    "id": "1797521387755",
+    "userId": 9,
+    "name": "yyyyy777",
+    "type": "Technical",
+    "level": "Beginner"
+  },
+  {
+    "id": "1797535426285",
+    "userId": 11,
+    "name": "yyyyy",
+    "type": "Technical",
+    "level": "Beginner"
+  }
+]

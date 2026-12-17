@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PSU Student Skill Record | Login</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <main class="register-page">
+
+        <!-- Left Side: University Image -->
+        <section class="image-side">
+
+            <div class="image-overlay">
+
+                <h1>Port Said University</h1>
+
+                <p>
+                    Your journey, your skills, your achievements.
+                    Welcome back to your professional student profile.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Right Side: Login Form -->
+        <section class="form-side">
+
+            <div class="register-card">
+
+                <h2>Welcome Back!</h2>
+
+                <p class="subtitle">
+                    Login to your PSU Student Skill Record
+                </p>
+
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="email">University Email *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your university email"
+                            required
+                            maxlength="150"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="password">Password *</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button type="submit" id="loginBtn">
+                        Login
+                    </button>
+
+                    <p id="message"></p>
+
+                </form>
+
+
+                <p class="register-link">
+                    Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>

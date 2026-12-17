@@ -1,0 +1,79 @@
+[
+    {
+        "user_id": 1,
+        "email": "mariamhagras7@eng.psu.edu.eg",
+        "password_hash": "$2b$12$aLM4NmPZFZ3HZBVp02rKpOU/PFMAlvOi1pYgFkRNvpUgxn20yeURq",
+        "created_at": "2026-12-16T12:57:22.608Z",
+        "updated_at": "2026-12-16T12:57:22.608Z"
+    },
+    {
+        "user_id": 2,
+        "email": "test@eng.psu.edu.eg",
+        "password_hash": "$2b$12$DUj/YSjPPfSOSn2Hjl/KBeo6g2fweRrQAqY7IoTMnYf4J0Ba.TQxu",
+        "created_at": "2026-12-16T13:11:57.294Z",
+        "updated_at": "2026-12-16T13:11:57.294Z"
+    },
+    {
+        "user_id": 3,
+        "email": "tasnim@eng.psu.edu.eg",
+        "password_hash": "$2b$12$lgd9hhSVwQr4D7S1aRgEo.lBJvVOusePKAsoej279HwM5W8Ls6Fza",
+        "created_at": "2026-12-16T15:25:28.024Z",
+        "updated_at": "2026-12-16T15:25:28.024Z"
+    },
+    {
+        "user_id": 4,
+        "email": "sara@eng.psu.edu.eg",
+        "password_hash": "$2b$12$NueIjzoZ6O/TfRKSYu2a0uj6b7mY.KiRs4uECd/7bbnAilW/wB4mq",
+        "created_at": "2026-12-16T16:01:08.300Z",
+        "updated_at": "2026-12-16T16:01:08.300Z"
+    },
+    {
+        "user_id": 5,
+        "email": "example@eng.psu.edu.eg",
+        "password_hash": "$2b$12$epqPll7a3MnuFq8VCNVQs.a5/89UJJrXtq1dz7zjx/iucz2./eMkm",
+        "created_at": "2026-12-16T17:38:16.885Z",
+        "updated_at": "2026-12-16T17:38:16.885Z"
+    },
+    {
+        "user_id": 6,
+        "email": "example1111111@eng.psu.edu.eg",
+        "password_hash": "$2b$12$XrX15yNoP3.Z0PaG4NaypuY2YpVwOFxQaF8KJDsjCVddBtbA5JmLi",
+        "created_at": "2026-12-16T17:42:38.839Z",
+        "updated_at": "2026-12-16T17:42:38.839Z"
+    },
+    {
+        "user_id": 7,
+        "email": "heba123@eng.psu.edu.eg",
+        "password_hash": "$2b$12$GThifTWYZoV4QqLN46BXy.JJUD7Yj8KD05XAO4s/ibzMPQ1VYVQeS",
+        "created_at": "2026-12-16T19:01:43.245Z",
+        "updated_at": "2026-12-16T19:01:43.245Z"
+    },
+    {
+        "user_id": 8,
+        "email": "heba1234@eng.psu.edu.eg",
+        "password_hash": "$2b$12$ZBQ42KBsWcBLg/uAY0RH.uEx7Wa6ikYtPQrahkOe/poR62GqJWOSK",
+        "created_at": "2026-12-16T20:39:54.753Z",
+        "updated_at": "2026-12-16T20:39:54.753Z"
+    },
+    {
+        "user_id": 9,
+        "email": "rahma88@eng.psu.edu.eg",
+        "password_hash": "$2b$12$uyPBEK9Lz7SP8i2ewgJMkeFlSqyyKoxnLgB/urg9IWNf.LV1PikF2",
+        "created_at": "2026-12-16T21:39:17.096Z",
+        "updated_at": "2026-12-16T21:39:17.096Z"
+    },
+    {
+        "user_id": 10,
+        "email": "ainor177546@eng.psu.edu.eg",
+        "password_hash": "$2b$12$qVOz.sKSKvm8Rlz2ehqZSek8becbSnTCHNmOHJCg7GodCruQ9vz16",
+        "created_at": "2026-12-17T10:52:13.044Z",
+        "updated_at": "2026-12-17T10:52:13.044Z"
+    },
+    {
+        "user_id": 11,
+        "email": "nana@eng.psu.edu.eg",
+        "password_hash": "$2b$12$VcJ6nqcE2SdDOiZnYBQIa.WAzrxd7S4.X8YRDcXOjJ4sCbl4fECte",
+        "created_at": "2026-12-17T19:22:13.168Z",
+        "updated_at": "2026-12-17T19:22:13.168Z"
+    }
+]

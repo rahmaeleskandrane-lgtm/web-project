@@ -1,0 +1,46 @@
+[
+  {
+    "type": "training",
+    "title": "web",
+    "organization": "web",
+    "description": "web",
+    "skills": "webb",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-12",
+    "id": 1797426574058,
+    "userId": 1
+  },
+  {
+    "type": "internship",
+    "title": "fullstack",
+    "organization": "gfds",
+    "description": "تحفة",
+    "skills": "front",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-15",
+    "id": 1797426777452,
+    "userId": 2
+  },
+  {
+    "type": "internship",
+    "title": "HJHJJKK",
+    "organization": "uuuuuuuuuuuuuuuuuuuuu",
+    "description": "YYYYYYY",
+    "skills": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-17",
+    "id": 1797521695559,
+    "userId": 9
+  },
+  {
+    "type": "internship",
+    "title": "nnnnnnnnnnnnn",
+    "organization": "jjjjjjjjjjjjjjjjjjjjjjjj",
+    "description": "mmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "skills": "",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-17",
+    "id": 1797535517095,
+    "userId": 11
+  }
+]

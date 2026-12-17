@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Profile | PSU Student Skill Record</title>
+    <link rel="stylesheet" href="../public/css/global.css">
+    <link rel="stylesheet" href="../public/css/layout.css">
+    <link rel="stylesheet" href="css/edit-profile.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <div class="main-content">
+
+            <!-- Navbar -->
+            <header class="navbar">
+
+                <div class="navbar-title">
+                    <span class="page-label">Student Portal</span>
+                    <h2>Edit Profile</h2>
+                </div>
+
+                <div class="navbar-right">
+                    <span class="navbar-user">My Account</span>
+                    <div class="navbar-avatar" id="headerAvatar">S</div>
+                </div>
+
+            </header>
+
+            <main class="edit-container">
+
+                <!-- Page Heading -->
+                <div class="page-heading">
+
+                    <div>
+                        <h1>Edit Profile</h1>
+                        <p>Update your personal information and profile picture.</p>
+                    </div>
+
+                </div>
+
+                <form id="editProfileForm" enctype="multipart/form-data">
+
+                    <!-- Profile Picture -->
+                    <section class="edit-card">
+
+                        <div class="card-heading">
+                            <div>
+                                <h3>Profile Picture</h3>
+                                <p>Add or change your profile photo</p>
+                            </div>
+
+                            <span class="card-icon">📷</span>
+                        </div>
+
+                        <div class="image-upload-section">
+
+                            <div class="image-preview-wrapper">
+
+                                <img id="imagePreview" src="" alt="Profile Preview" hidden>
+
+                                <div id="imageInitials">
+                                    S
+                                </div>
+
+                            </div>
+
+                            <div class="image-upload-info">
+
+                                <label for="profileImageInput" class="upload-button">
+                                    Choose Image
+                                </label>
+
+                                <input type="file" id="profileImageInput" name="profileImage"
+                                    accept="image/png, image/jpeg, image/webp" hidden>
+
+                                <p>JPG, PNG or WEBP</p>
+                                <p>Maximum file size: 5MB</p>
+
+                                <button type="button" id="removeImageButton" class="remove-image-button" hidden>
+                                    Remove new image
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Personal Information -->
+                    <section class="edit-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>Personal Information</h3>
+                                <p>Update your student information</p>
+                            </div>
+
+                            <span class="card-icon">👤</span>
+
+                        </div>
+
+                        <div class="form-grid">
+
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+
+                                <input type="text" id="fullName" name="full_name" required>
+                            </div>
+
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">University Email</label>
+
+                                <input type="email" id="email" name="email" readonly>
+
+                                <small>Email cannot be changed.</small>
+                            </div>
+
+
+                            <!-- Student ID -->
+                            <div class="form-group">
+                                <label for="studentId">Student ID *</label>
+
+                                <input type="text" id="studentId" name="student_id" required>
+                            </div>
+
+
+                            <!-- Faculty -->
+                            <div class="form-group">
+                                <label for="faculty">Faculty</label>
+
+                                <input type="text" id="faculty" name="faculty" readonly>
+
+                                <small>Faculty cannot be changed.</small>
+                            </div>
+
+
+                            <!-- Department -->
+                            <div class="form-group">
+                                <label for="department">Department</label>
+
+                                <input type="text" id="department" name="department">
+                            </div>
+
+
+                            <!-- Academic Year -->
+                            <div class="form-group">
+                                <label for="academicYear">Academic Year</label>
+
+                                <input type="text" id="academicYear" name="academic_year">
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- About Me -->
+                    <section class="edit-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>About Me</h3>
+                                <p>Write a short introduction about yourself</p>
+                            </div>
+
+                            <span class="card-icon">✦</span>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bio">Bio</label>
+
+                            <textarea id="bio" name="bio" rows="5" maxlength="500"
+                                placeholder="Tell us a little about yourself..."></textarea>
+
+                            <small>Maximum 500 characters.</small>
+                        </div>
+
+                    </section>
+
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+
+                        <a href="profile.html" class="cancel-button">
+                            Cancel
+                        </a>
+
+                        <button type="submit" id="saveButton" class="save-button">
+                            Save Changes
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <footer class="edit-footer">
+                    PSU Student Skill Record
+                </footer>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="../public/js/sidebar.js"></script>
+    <script src="js/edit-profile.js"></script>
+
+</body>
+
+</html>

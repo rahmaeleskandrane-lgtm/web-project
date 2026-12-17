@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | PSU Student Skill Record</title>
+
+    <link rel="stylesheet" href="../public/css/global.css">
+    <link rel="stylesheet" href="../public/css/layout.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <div class="main-content">
+
+            <!-- Top Navbar -->
+            <header class="navbar">
+
+                <div class="navbar-title">
+                    <span class="page-label">Student Portal</span>
+                    <h2>Dashboard</h2>
+                </div>
+
+                <div class="navbar-right">
+                    <span class="navbar-user">My Account</span>
+                    <div class="navbar-avatar" id="headerAvatar">S</div>
+                </div>
+
+            </header>
+
+            <!-- Dashboard Content -->
+            <main class="dashboard-container">
+
+                <!-- Page Heading -->
+                <!-- Original Page Heading (kept as comment):
+                <div class="page-heading">
+                    <div>
+                        <h1>Student Dashboard</h1>
+                        <p>Welcome to your personal student portal.</p>
+                    </div>
+                </div>
+                -->
+                <div class="page-heading">
+                    <div>
+                        <h1>Progress &amp; Analytics Dashboard</h1>
+                        <p>Track your academic growth, skill mastery, learning hours, and portfolio milestones.</p>
+                    </div>
+                    <div class="dashboard-status" id="dashboardStatus" aria-live="polite">
+                        Syncing your progress...
+                    </div>
+                </div>
+
+                <!-- Welcome Section -->
+                <section class="welcome-card">
+
+                    <div class="welcome-text">
+                        <span class="welcome-label">WELCOME BACK</span>
+
+                        <h1>
+                            Hello, <span id="studentName">Loading...</span>!
+                        </h1>
+
+                        <!-- Original welcome paragraph (kept as comment):
+                        <p>
+                            Keep track of your academic information
+                            and personal profile.
+                        </p>
+                        -->
+                        <p>
+                            Keep track of your skills growth, completed courses,
+                            training hours, and portfolio progress in one place.
+                        </p>
+
+                        <div class="welcome-actions">
+                            <a href="profile.html" class="welcome-button">
+                                View My Profile
+                            </a>
+                            <!-- <a href="../member-3/my_course.html" class="welcome-button welcome-button-outline">
+                                + Manage Courses
+                            </a> -->
+                        </div>
+                    </div>
+
+                    <div class="welcome-avatar">
+
+                        <img
+                            id="studentImage"
+                            src=""
+                            alt="Student Profile Picture"
+                            hidden
+                        >
+
+                        <div id="studentInitials">
+                            S
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- KPI Overview Cards -->
+                <section class="kpi-grid" aria-label="Progress Summary">
+                    <article class="kpi-card">
+                        <div class="kpi-top">
+                            <span class="kpi-label">Courses &amp; Certs</span>
+                            <span class="kpi-icon">📚</span>
+                        </div>
+                        <div class="kpi-value" id="kpiCourses">0</div>
+                        <p class="kpi-sub" id="kpiCourseHours">0 learning hours logged</p>
+                    </article>
+
+                    <article class="kpi-card">
+                        <div class="kpi-top">
+                            <span class="kpi-label">Skills Mastery</span>
+                            <span class="kpi-icon">💻</span>
+                        </div>
+                        <div class="kpi-value" id="kpiSkills">0</div>
+                        <p class="kpi-sub" id="kpiSkillsBreakdown">0 Technical · 0 Soft</p>
+                    </article>
+
+                    <article class="kpi-card">
+                        <div class="kpi-top">
+                            <span class="kpi-label">Projects &amp; Events</span>
+                            <span class="kpi-icon">📁</span>
+                        </div>
+                        <div class="kpi-value" id="kpiPortfolio">0</div>
+                        <p class="kpi-sub" id="kpiPortfolioBreakdown">0 Projects · 0 Activities</p>
+                    </article>
+
+                    <article class="kpi-card">
+                        <div class="kpi-top">
+                            <span class="kpi-label">Awards &amp; Training</span>
+                            <span class="kpi-icon">🏆</span>
+                        </div>
+                        <div class="kpi-value" id="kpiExperience">0</div>
+                        <p class="kpi-sub" id="kpiExperienceBreakdown">0 Achievements · 0 Trainings</p>
+                    </article>
+                </section>
+
+                <!-- Progress Tracking Bars -->
+                <section class="dashboard-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Progress Tracker</h2>
+                            <p>Live completion metrics calculated from your student record.</p>
+                        </div>
+
+                        <div class="overall-score-badge">
+                            <span>Overall Readiness</span>
+                            <strong id="overallScoreValue">0%</strong>
+                        </div>
+                    </div>
+
+                    <div class="progress-list">
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <div>
+                                    <h3>Profile Completeness</h3>
+                                    <span class="progress-detail" id="profileProgressDetail">0 / 8 profile fields completed</span>
+                                </div>
+                                <strong class="progress-percent" id="profileProgressPercent">0%</strong>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill progress-navy" id="profileProgressBar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <div>
+                                    <h3>Skill Level Mastery</h3>
+                                    <span class="progress-detail" id="skillsProgressDetail">Average mastery across recorded skills</span>
+                                </div>
+                                <strong class="progress-percent" id="skillsProgressPercent">0%</strong>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill progress-blue" id="skillsProgressBar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <div>
+                                    <h3>Course Learning Hours Goal (Target: 40 hrs)</h3>
+                                    <span class="progress-detail" id="coursesProgressDetail">0 / 40 hours completed</span>
+                                </div>
+                                <strong class="progress-percent" id="coursesProgressPercent">0%</strong>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill progress-teal" id="coursesProgressBar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <div>
+                                    <h3>Portfolio &amp; Experience Diversity</h3>
+                                    <span class="progress-detail" id="portfolioProgressDetail">0 / 6 portfolio &amp; training areas active</span>
+                                </div>
+                                <strong class="progress-percent" id="portfolioProgressPercent">0%</strong>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill progress-amber" id="portfolioProgressBar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Analytics Charts -->
+                <section class="charts-grid" aria-label="Analytics Charts">
+
+                    <article class="dashboard-section chart-card">
+                        <div class="section-heading">
+                            <div>
+                                <h2>Activity Timeline</h2>
+                                <p>Monthly progress across courses, trainings, achievements &amp; projects.</p>
+                            </div>
+                            <span class="section-icon">📈</span>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="activityTimelineChart"></canvas>
+                        </div>
+                        <p class="chart-empty" id="timelineEmptyMsg" hidden>No dated activities yet. Add courses, trainings, achievements, or projects to see your timeline.</p>
+                    </article>
+
+                    <article class="dashboard-section chart-card">
+                        <div class="section-heading">
+                            <div>
+                                <h2>Skills by Level</h2>
+                                <p>Breakdown of Beginner, Intermediate, and Advanced skills.</p>
+                            </div>
+                            <span class="section-icon">🎯</span>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="skillsLevelChart"></canvas>
+                        </div>
+                        <p class="chart-empty" id="skillsEmptyMsg" hidden>No skills added yet.</p>
+                    </article>
+
+                    <article class="dashboard-section chart-card">
+                        <div class="section-heading">
+                            <div>
+                                <h2>Record Distribution</h2>
+                                <p>Volume of entries across every section of your portfolio.</p>
+                            </div>
+                            <span class="section-icon">📊</span>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="recordBreakdownChart"></canvas>
+                        </div>
+                    </article>
+
+                    <article class="dashboard-section chart-card">
+                        <div class="section-heading">
+                            <div>
+                                <h2>Courses by Category</h2>
+                                <p>Distribution of your completed courses and certifications.</p>
+                            </div>
+                            <span class="section-icon">🧩</span>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="coursesCategoryChart"></canvas>
+                        </div>
+                        <p class="chart-empty" id="coursesEmptyMsg" hidden>No courses added yet.</p>
+                    </article>
+
+                </section>
+
+                <!-- Recent Milestones -->
+                <section class="dashboard-section">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Recent Progress Milestones</h2>
+                            <p>Latest updates from your courses, trainings, achievements, and projects.</p>
+                        </div>
+                        <span class="section-icon">🕒</span>
+                    </div>
+
+                    <ul class="milestones-list" id="recentMilestones">
+                        <li class="milestone-empty">Loading recent progress...</li>
+                    </ul>
+                </section>
+
+                <!-- Student Information -->
+                <section class="dashboard-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Student Information</h2>
+                            <p>Your academic information at a glance.</p>
+                        </div>
+
+                        <span class="section-icon">🎓</span>
+                    </div>
+
+                    <div class="student-info-grid">
+
+                        <div class="student-info-card">
+                            <span class="info-icon">🆔</span>
+
+                            <div>
+                                <label>Student ID</label>
+                                <p id="studentId">--</p>
+                            </div>
+                        </div>
+
+                        <div class="student-info-card">
+                            <span class="info-icon">🏛️</span>
+
+                            <div>
+                                <label>Faculty</label>
+                                <p id="faculty">--</p>
+                            </div>
+                        </div>
+
+                        <div class="student-info-card">
+                            <span class="info-icon">📚</span>
+
+                            <div>
+                                <label>Department</label>
+                                <p id="department">--</p>
+                            </div>
+                        </div>
+
+                        <div class="student-info-card">
+                            <span class="info-icon">📅</span>
+
+                            <div>
+                                <label>Academic Year</label>
+                                <p id="academicYear">--</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Quick Access -->
+                <section class="dashboard-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Quick Access</h2>
+                            <p>Jump straight to update any part of your progress.</p>
+                        </div>
+
+                        <span class="section-icon">⚡</span>
+                    </div>
+
+                    <!-- Original Quick Access Grid (kept as comment):
+                    <div class="quick-access-grid">
+
+                        <a href="profile.html" class="quick-access-card">
+
+                            <div class="quick-icon">👤</div>
+
+                            <div>
+                                <h3>My Profile</h3>
+                                <p>View your personal information.</p>
+                            </div>
+
+                            <span class="card-arrow">→</span>
+
+                        </a>
+
+                        <a href="edit-profile.html" class="quick-access-card">
+
+                            <div class="quick-icon">✏️</div>
+
+                            <div>
+                                <h3>Edit Profile</h3>
+                                <p>Update your personal information.</p>
+                            </div>
+
+                            <span class="card-arrow">→</span>
+
+                        </a>
+
+                    </div>
+                    -->
+
+                    <div class="quick-access-grid">
+
+                        <a href="../member-3/my_course.html" class="quick-access-card">
+                            <div class="quick-icon">📚</div>
+                            <div>
+                                <h3>Courses &amp; Certifications</h3>
+                                <p>Add courses and track learning hours.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                        <a href="../member2/skills.html" class="quick-access-card">
+                            <div class="quick-icon">💻</div>
+                            <div>
+                                <h3>Skills Tracker</h3>
+                                <p>Log technical and soft skill levels.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                        <a href="../member-4/training.html" class="quick-access-card">
+                            <div class="quick-icon">🎓</div>
+                            <div>
+                                <h3>Training &amp; Internships</h3>
+                                <p>Record practical field experience.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                        <a href="../member2/achievements.html" class="quick-access-card">
+                            <div class="quick-icon">🏆</div>
+                            <div>
+                                <h3>Achievements</h3>
+                                <p>Add awards and academic milestones.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                        <a href="profile.html" class="quick-access-card">
+                            <div class="quick-icon">👤</div>
+                            <div>
+                                <h3>My Profile</h3>
+                                <p>View your full student record.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                        <a href="edit-profile.html" class="quick-access-card">
+                            <div class="quick-icon">✏️</div>
+                            <div>
+                                <h3>Edit Profile</h3>
+                                <p>Complete your personal information.</p>
+                            </div>
+                            <span class="card-arrow">→</span>
+                        </a>
+
+                    </div>
+
+                </section>
+                <!-- Footer -->
+                <footer class="dashboard-footer">
+                    PSU Student Skill Record
+                </footer>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <!-- Chart.js CDN (with built-in Canvas fallback in dashboard.js if offline) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+    <!-- Dashboard JavaScript -->
+    <script src="js/dashboard.js"></script>
+
+    <!-- Sidebar JavaScript -->
+    <script src="../public/js/sidebar.js"></script>
+
+</body>
+</html>

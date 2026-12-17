@@ -1,0 +1,32 @@
+:root {
+    --navy-900: #102A43;
+    --navy-800: #173F67;
+    --blue-700: #2563A6;
+    --blue-500: #60A5FA;
+    --blue-50: #EFF6FF;
+
+    --bg-main: #F8FAFC;
+    --bg-white: #FFFFFF;
+
+    --text-primary: #1E293B;
+    --text-secondary: #64748B;
+
+    --border-color: #E2E8F0;
+
+    --radius-md: 12px;
+    --radius-lg: 18px;
+
+    --shadow-md: 0 6px 20px rgba(16,42,67,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-main);
+    color: var(--text-primary);
+}

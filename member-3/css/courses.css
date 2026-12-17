@@ -1,0 +1,298 @@
+
+/* =====================================
+   COURSES & CERTIFICATIONS
+   Modern Professional Design
+===================================== */
+
+:root {
+    --course-navy: #173B5E;
+    --course-blue: #2878B8;
+    --course-light: #EAF3FA;
+    --course-bg: #F5F8FC;
+    --course-text: #26374A;
+    --course-muted: #718096;
+    --course-border: #E3EAF1;
+    --course-white: #FFFFFF;
+}
+
+/* Page background */
+
+body {
+    background: var(--course-bg);
+    color: var(--course-text);
+}
+
+/* Page header */
+
+.main-content > .page-header {
+    margin: 25px 0 30px;
+    padding: 10px 5px;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    font-weight: 750;
+    color: var(--course-navy);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.page-header p {
+    color: var(--course-muted);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+
+.main-content .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 21px;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.main-content .btn-primary {
+    background: var(--course-navy);
+    color: white;
+}
+
+.main-content .btn-primary:hover {
+    background: var(--course-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(23, 59, 94, 0.18);
+}
+
+.main-content .btn-secondary {
+    background: var(--course-light);
+    color: var(--course-navy);
+}
+
+.main-content .btn-secondary:hover {
+    background: #D9EAF8;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   MY COURSES CARDS
+===================================== */
+
+#coursesList.card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding: 0;
+    margin-top: 25px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Individual course card */
+
+#coursesList > article.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--course-white);
+    padding: 26px;
+    border: 1px solid var(--course-border);
+    border-radius: 17px;
+    box-shadow: 0 5px 20px rgba(28, 55, 82, 0.05);
+    min-width: 0;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+#coursesList > article.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: var(--course-blue);
+    border-radius: 17px 0 0 17px;
+}
+
+#coursesList > article.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(28, 55, 82, 0.11);
+    border-color: #C8DDED;
+}
+
+/* Course name */
+
+#coursesList > article.card h2 {
+    color: var(--course-navy);
+    font-size: 21px;
+    font-weight: 750;
+    margin: 0 0 17px;
+    text-transform: capitalize;
+}
+
+/* Course information */
+
+#coursesList > article.card p {
+    color: var(--course-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+#coursesList > article.card p strong {
+    color: var(--course-text);
+    font-weight: 650;
+}
+
+/* View details button */
+
+#coursesList > article.card .btn {
+    margin-top: 18px;
+    min-width: 125px;
+}
+
+/* Empty courses message */
+
+#coursesList > p {
+    grid-column: 1 / -1;
+    background: white;
+    padding: 30px;
+    border: 1px solid var(--course-border);
+    border-radius: 15px;
+    color: var(--course-muted);
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(28, 55, 82, 0.04);
+}
+
+/* =====================================
+   COURSE DETAILS
+===================================== */
+
+#courseDetails.card {
+    background: var(--course-white);
+    border: 1px solid var(--course-border);
+    border-radius: 17px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(28, 55, 82, 0.05);
+}
+
+#courseDetails h2 {
+    color: var(--course-navy);
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+#courseDetails p {
+    color: var(--course-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+#courseDetails strong {
+    color: var(--course-text);
+}
+
+#courseDetails img {
+    display: block;
+    max-width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 1px solid var(--course-border);
+}
+
+#courseDetails > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+#courseDetails a:not(.btn) {
+    color: var(--course-blue);
+    font-weight: 600;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+    #coursesList.card {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-content > .page-header {
+        margin-top: 15px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    #coursesList > article.card {
+        padding: 22px;
+    }
+
+    #courseDetails.card {
+        padding: 20px;
+    }
+
+    #courseDetails > div:last-child {
+        flex-direction: column;
+    }
+
+    #courseDetails > div:last-child .btn {
+        width: 100%;
+    }
+}
+
+/* Search and Filter Controls */
+.course-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+  padding: 20px;
+  background: var(--bg-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.course-controls .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.course-controls label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.course-controls .form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .course-controls {
+    grid-template-columns: 1fr;
+  }
+}

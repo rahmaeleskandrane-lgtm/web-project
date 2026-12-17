@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Achievements | PSU Dashboard</title>
+
+    <link rel="stylesheet" href="../public/css/global.css">
+    <link rel="stylesheet" href="../public/css/components.css">
+    <link rel="stylesheet" href="../public/css/layout.css">
+
+    <style>
+        :root {
+            --navy-900: #102A43;
+            --navy-800: #173F67;
+            --blue-700: #2563A6;
+            --blue-500: #60A5FA;
+            --blue-50: #EFF6FF;
+            --bg-main: #F8FAFC;
+            --text-primary: #1E293B;
+            --text-secondary: #64748B;
+            --border-color: #E2E8F0;
+        }
+
+        body {
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-family: Arial, sans-serif;
+        }
+
+        .main-content {
+            padding: 25px;
+        }
+
+        .page-intro {
+            margin-bottom: 25px;
+        }
+
+        .page-intro h2 {
+            color: var(--navy-900);
+            margin-bottom: 8px;
+        }
+
+        .page-intro p {
+            color: var(--text-secondary);
+        }
+
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .stat-card h4 {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .stat-card h2 {
+            color: var(--navy-800);
+            font-size: 30px;
+            margin: 0;
+        }
+
+        .content-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            margin-bottom: 25px;
+        }
+
+        .content-card h3 {
+            color: var(--navy-900);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            color: var(--text-primary);
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 14px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--blue-700);
+        }
+
+        .primary-btn {
+            background: var(--navy-800);
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .primary-btn:hover {
+            background: var(--blue-700);
+        }
+
+        .achievements-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        .achievement-card {
+            background: white;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            border-top: 4px solid var(--blue-700);
+        }
+
+        .achievement-card h3 {
+            color: var(--navy-900);
+            margin: 0 0 12px;
+        }
+
+        .achievement-category {
+            display: inline-block;
+            background: var(--blue-50);
+            color: var(--blue-700);
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .achievement-date {
+            color: var(--text-secondary);
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .achievement-description {
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .achievement-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .edit-btn,
+        .delete-btn {
+            border: none;
+            padding: 7px 13px;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .edit-btn {
+            background: var(--blue-700);
+        }
+
+        .delete-btn {
+            background: #DC2626;
+        }
+
+        .empty-message {
+            color: var(--text-secondary);
+            background: var(--blue-50);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .main-content {
+                padding: 12px;
+            }
+
+            .content-card {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <main class="main-content">
+
+            <section class="page-intro">
+                <h2>My Achievements</h2>
+                <p>Showcase your honors, awards and accomplishments.</p>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-container">
+
+                <div class="stat-card">
+                    <h4>Total Achievements</h4>
+                    <h2 id="total-achievements">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Honors</h4>
+                    <h2 id="honors-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Awards</h4>
+                    <h2 id="awards-count">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Add Achievement Form -->
+            <section class="content-card">
+
+                <h3 id="form-title">Add New Achievement</h3>
+
+                <form id="achievement-form">
+
+                    <div class="form-group">
+                        <label for="achievement-title">
+                            Achievement Title
+                        </label>
+
+                        <input
+                            type="text"
+                            id="achievement-title"
+                            placeholder="Enter achievement title"
+                            maxlength="100"
+                            required>
+
+                        <small style="color: #64748B;">
+                            Maximum 100 characters.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="achievement-category">
+                            Category
+                        </label>
+
+                        <select id="achievement-category" required>
+                            <option value="Honor">Honor</option>
+                            <option value="Award">Award</option>
+                            <option value="Competition">Competition</option>
+                            <option value="Academic Excellence">Academic Excellence</option>
+                            <option value="Volunteering">Volunteering</option>
+                            <option value="Leadership">Leadership</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="achievement-date">Date</label>
+
+                        <input
+                            type="date"
+                            id="achievement-date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="achievement-description">
+                            Description
+                        </label>
+
+                        <textarea
+                            id="achievement-description"
+                            placeholder="Write a short description..."
+                            maxlength="500"
+                            required></textarea>
+
+                        <small style="color: #64748B;">
+                            Maximum 500 characters. 
+                        </small>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="primary-btn"
+                        id="submit-btn">
+                        Add Achievement
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- Achievements Display -->
+            <section class="content-card">
+
+                <h3>My Achievements</h3>
+
+                <div
+                    class="achievements-list"
+                    id="achievements-list">
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Page JavaScript -->
+    <script src="achievements.js"></script>
+    <script src="../public/js/sidebar.js"></script>
+
+</body>
+</html>

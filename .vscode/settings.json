@@ -1,0 +1,9 @@
+{
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "backend/**",
+    "**/backend/**"
+  ],
+  "liveServer.settings.port": 5501,
+  "python.terminal.useEnvFile": true
+}
